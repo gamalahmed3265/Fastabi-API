@@ -1,3 +1,4 @@
+import utils.session
 from PIL import Image
 import io
 import pandas as pd
